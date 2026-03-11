@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import TaskForm from "../components/TaskForm";
 import TaskCard from "../components/TaskCard";
 import FilterBar from "../components/FilterBar";
-import "./dashboard.css";
+import "./Dashboard.css";
 
 function Dashboard() {
 
